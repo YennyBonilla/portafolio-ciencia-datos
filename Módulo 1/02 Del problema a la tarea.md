@@ -2,17 +2,17 @@
 
 ## El problema, como lo pediría un jefe o un cliente
 
-> Hay instituciones públicas de educación superior que reciben subsidio estatal y federal, pero sin embargo, presentan problemas financieros que llegan a ser graves y a los que no se les vislumbra una solución breve ni a corto plazo, que sea suficiente y sostenible en el tiempo para evitar su quiebra.
+> Hay instituciones públicas de educación superior que reciben subsidio estatal y federal, pero sin embargo, presentan problemas financieros que llegan a ser graves y a los que no se les vislumbra una solución breve ni a corto plazo, que sea suficiente y sostenible en el tiempo para evitar su vulnerabilidad financiera
 
 ## Pregunta de datos
 
-¿Qué contribuye a que haya instituciones de educación superior en crisis financiera, y cómo podría aminorarse la problemática?
+¿Qué contribuye a que haya instituciones de educación superior en crisis financiera, y cómo podría aminorarse la problemática? ¿Qué característacas tiene el personal que labora en las instituciones?
 
-En las instituciones de educación superior no se conoce cómo se distribuye su personal entre funciones docentes y administrativas, por entidad y sostenimiento, lo que dificulta planear la planta de personal y los gastos presupuestales de la institución.
+En las instituciones de educación superior no se conoce cómo se distribuye su personal, entre el personal que desempeña funciones docentes y administrativas, por entidad, lo que dificulta planear la planta de personal y los gastos presupuestales de la institución.
 
 ## Decisión que apoya
 
-Tener conocimiento de los factores que contribuyen a la crisis de una institución beneficia en conocer la implementación o ajuste a la normativa interna que contribuya a la sostenibilidad de la institución.
+Tener conocimiento del tipo de personal que labora en las instituciones como factor que contribuye a la vulnerabilidad financiera de una institución, es de utilidad debido a que conocer la estructura interna determinar la posibilidad de ajustar la normativa interna y la orientación que debe considerar que contribuya a la sostenibilidad en el tiempo de la institución.
 
 ## ¿Qué datos necesitaría?
 
