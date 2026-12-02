@@ -1,28 +1,28 @@
 # 04 — Mi primer Commit
 
 ## Tu repositorio con el README «Sobre mí» y tus archivos 01 a 03 en modulo-1/
-![Inicio de datos](img/README archivos 01 a 03.png)
+  ![Actidades 01 a la 03](img/README_archivos_01_a_03.png)
 
 ## En una línea cada uno qué hacen:
-### status:
+### "status":
  > Revisa el estado de lo preparado para agregar al próximo commit
  
-### add: 
+### "add": 
  > Prepara los cambios para agregarlos al próximo commit
 
-### commit:
+### "commit":
  > Mensaje que indica los cambios realizados en ese momento, indica quién y cuándo se creó; y así poder regresar a una versión anterior.
 
-### push:
+### "push":
  > Publica el cambio realizado en GitHub
 
-### log:
+### "log":
  > Sirve para consultar el historial
 
-### checkout
+### "checkout"
  > Sirve para cambiar de rama o restaurar
 
-### revert
+### "revert"
  > Deshace lo guardado en un commit de forma segura
 
 ## Archivo de trabajo que versionarías en Git
