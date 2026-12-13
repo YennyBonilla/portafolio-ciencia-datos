@@ -24,7 +24,7 @@ Con los datos de la tabla dinámica anterior se creó una tabla resumen de propo
 | Actividad exclusiva de docencia | 53.5% | 54.4% |
 | Total | 100.0% | 100.0% |
 
-Dentro de las instituciones públicas y privadas más del 53% del personal contratado realiza actividades exclusivamente docentes.
+Dentro de las instituciones públicas y privadas más del 53% del personal contratado realiza actividades docentes.
 
 ## ¿Hay diferencia entre la desagregación de instituciones públicas y privadas respecto a la proporción de personal contratado dentro de las instituciones que realizan actividades exclusivamente docentes?
 
