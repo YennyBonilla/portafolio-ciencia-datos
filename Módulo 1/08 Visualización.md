@@ -19,7 +19,7 @@ Hasta ahora se ha revisado la proporción de personal docente respecto a los tot
 
 ### Hallazgo
 ![A8_G_subcontrol_D](img/A8_G_subcontrol_D.png)
-> Las instituciones autónomas no llegan al 50% en la proporción promedio  de docentes contratados, por debajo del resto de IES, en contraste con las IES privadas sin subsidio que rebasan el 60%.
+> Las instituciones autónomas no llegan al 50% en la proporción promedio de docentes contratados, por debajo del resto de IES, en contraste con las IES privadas sin subsidio que rebasan el 60%. 
 ## ¿En promedio qué proporción de personal docente contratan las instituciones autónomas respecto al total de personal contratado reportado?
 
 ### Primer gráfico obtenido

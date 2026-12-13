@@ -6,7 +6,7 @@
 
 ## Pregunta de datos
 
-¿Qué contribuye a que haya instituciones de educación superior en crisis financiera, y cómo podría aminorarse la problemática? ¿Qué característacas tiene el personal que labora en las instituciones?
+¿Qué contribuye a que haya instituciones de educación superior en crisis financiera, y cómo podría aminorarse la problemática? ¿Qué características tiene el personal que labora en las instituciones?
 
 En las instituciones de educación superior no se conoce cómo se distribuye su personal, entre el personal que desempeña funciones docentes y administrativas, por entidad, lo que dificulta planear la planta de personal y los gastos presupuestales de la institución.
 
