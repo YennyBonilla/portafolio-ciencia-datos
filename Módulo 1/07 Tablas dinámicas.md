@@ -51,7 +51,7 @@ Con los datos de la tabla dinámica anterior se creó una tabla resumen de propo
 | Privada | PRIVADO | 45.56% | 54.44% | 100.0% |
 | Privada | SUBSIDIO | 62.46% | 37.54% | 100.0% |
 
-Resalta que en las instituciones privadas, las que reciben subsidio presentan marcadamente un porcentaje más alto de personal contratado que realiza actividades distintas a la docencia con un 62.46%.
+Resalta que, en las instituciones privadas, las que reciben subsidio presentan marcadamente un porcentaje más alto de personal contratado que realiza actividades distintas a la docencia con un 62.46%.
 
 ## ¿En qué proporción laboran hombres y mujeres por tipo de institución?
 
