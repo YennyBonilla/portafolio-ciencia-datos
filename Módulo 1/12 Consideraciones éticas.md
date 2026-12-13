@@ -2,22 +2,29 @@
 
 ## **Parte 1 ・ Checklist** de 8 preguntas aplicado a tu proyecto: sí o no y una línea
 
-**1.** ¿Tiene datos personales? ¿Y sensibles? NO
-> Se trata de datos institucionales
-**2.** ¿Se podría reidentificar a alguien cruzando columnas? NO, 
-> Sin embargo, se podría identificar a una institución.
+**1.** ¿Tiene datos personales? ¿Y sensibles? 
+> No, se trata de datos institucionales
+
+**2.** ¿Se podría reidentificar a alguien cruzando columnas?
+> No, sin embargo, se podría identificar a una institución.
+
 **3.** ¿Qué grupos están sub o sobrerrepresentados? 
 > Las instituciones privadas con subsidio están subrepresentadas debido a que son muy pocas instituciones con esas características.
-**4.** ¿Alguna variable es proxy de un atributo sensible? NO
-> La información es a nivel institucional
+
+**4.** ¿Alguna variable es proxy de un atributo sensible?
+> No, la información es a nivel institucional
+
 **5.** ¿Quién podría salir perjudicado por una decisión tomada con mi dashboard? 
 > Las instituciones que se perciban con una proporción menor al 50% del personal docente en las instituciones pueden tener problemas políticos o internos por los cambios que se deriven del análisis. 
-**6.** ¿Podría explicarle el resultado a esa persona? SI
-> se trata de promedios, conteos y cifras concretas.
+
+**6.** ¿Podría explicarle el resultado a esa persona?
+> Si, se trata de promedios, conteos y cifras concretas.
+
 **7.** Si se automatizara, ¿a cuántas personas afectaría? 
 > Afectaría a muchas personas, sería a una comunidad educativa.
-**8.** ¿Habría forma de corregir un error o apelar? SI
-> Los resultados estarían sujetos a la revisión exhaustiva de las instituciones al interior de sus circunstancias y alternativas en el ámbito de su autonomía.
+
+**8.** ¿Habría forma de corregir un error o apelar?
+> Si, los resultados estarían sujetos a la revisión exhaustiva de las instituciones al interior de sus circunstancias y alternativas en el ámbito de su autonomía.
 
 ## **Parte 2 ・ Un caso de O’Neil** (media cuartilla): su opacidad, escala y daño, y un cambio que lo haría menos dañino
 ### Opacidad
