@@ -1,14 +1,14 @@
 # Módulo 1 · Fundamentos y Estratégias: Reporte del proyecto
 
-## ¿Cómo se distribuye el personal de las instituciones de educación superior por función y sexo?
+## ¿Cómo se distribuye el personal de las instituciones de educación superior, esa distribución puede ser un factor de vulnerabilidad financiera?
 
 ## El problema
 
-Hay instituciones de educación superior públicas, con subsidio estatal y federal, en crisis financiera. Una parte importante de su gasto es la planta de personal, pero no se conoce bien cómo se distribuye ese personal entre funciones docentes y administrativas, ni cómo varía la presencia de mujeres en cada función por entidad y sostenimiento. Sin ese mapa es difícil planear la planta de personal, ajustar la normativa interna para la sostenibilidad de la institución y diseñar políticas de igualdad.
+Hay instituciones de educación superior públicas, con subsidio estatal y federal, en crisis financiera. Una parte importante de su gasto es la planta de personal, pero no se conoce bien cómo se distribuye ese personal entre funciones docentes y administrativas, ni cómo varía la presencia de mujeres en cada función por entidad y sostenimiento. Sin ese mapa es difícil planear la planta de personal, ajustar la normativa interna para la sostenibilidad de la institución y diseñar políticas públicas.
 
 ## La pregunta
 
-¿Cómo varía la proporción entre personal docente y administrativo, en cada función, por entidad, institución y sostenimiento en las instituciones de educación superior en el ciclo 2025-2026?
+¿Cómo varía la proporción entre personal docente y administrativo, en cada función, institución y sostenimiento en las instituciones de educación superior (públicas y privadas) en el ciclo 2025-2026?
 
 Es una pregunta **descriptiva**: busca describir cómo se reparte el personal entre funciones (docente, administrativo, directivo, investigación) y entre mujeres y hombres, no predecir un caso nuevo ni probar una causa.
 
