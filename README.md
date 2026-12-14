@@ -22,20 +22,9 @@ Este repositorio reúne mi trabajo en el Diplomado en Ciencia de Datos de la Fac
 
 ### Módulo 1 · Fundamentos y Estrategia en Ciencia de Datos 
 
-Proyecto: ¿Cómo se distribuye el personal de las instituciones de educación superior por función? El reporte completo está en el [README del Módulo 1](<Módulo 1/README.md>).
+### Módulo 2. Gestión y manejo de datos 
 
-1. [Perfil](<Módulo 1/01 Perfil.md>)
-2. [Del problema a la tarea](<Módulo 1/02 Del problema a la tarea.md>)
-3. [Ficha de proyecto](<Módulo 1/03 Ficha de proyecto.md>)
-4. [Primer Commit](<Módulo 1/04 Primer Commit.md>)
-5. [Datos ordenados](<Módulo 1/05 Datos ordenados.md>)
-6. [Funciones en excel](<Módulo 1/06 Funciones en excel.md>)
-7. [Tablas dinámicas](<Módulo 1/07 Tablas dinámicas.md>)
-8. [Visualización](<Módulo 1/08 Visualización.md>)
-9. [Storytelling](<Módulo 1/09 Storytelling.md>)
-10. [Power Bi](<Módulo 1/10 Power Bi.md>)
-11. [Dashboard](<Módulo 1/11 Dashboard.md>)
-12. [Consideraciones éticas](<Módulo 1/12 Consideraciones éticas.md>)
-13. [IA](<Módulo 1/13 IA.md>)
-14. [Siguientes pasos](<Módulo 1/14 Siguientes pasos.md>)
-15. [Reflexión](<Módulo 1/15 Reflexión.md>)
+### Módulo 3. Machine Learning y Modelado Predictivo 
+
+### Módulo 4. Despliegue de modelos y tecnologías en la nube 
+

@@ -46,6 +46,10 @@ A la SEP y a las instituciones de educación superior que planean su planta de p
 
 ## Actividades del módulo
 
+### Módulo 1 · Fundamentos y Estrategia en Ciencia de Datos 
+
+Proyecto: ¿Cómo se distribuye el personal de las instituciones de educación superior por función? El reporte completo está en el [README del Módulo 1](<Módulo 1/README.md>).
+
 1. [Perfil](<01 Perfil.md>)
 2. [Del problema a la tarea](<02 Del problema a la tarea.md>)
 3. [Ficha de proyecto](<03 Ficha de proyecto.md>)
