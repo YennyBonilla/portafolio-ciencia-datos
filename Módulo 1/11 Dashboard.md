@@ -9,3 +9,4 @@ Con lo anterior es posible decidir qué instituciones tienen en promedio menos p
 ![A11_PBI_1](img/A11_PBI_1.png)
 ![A11_PBI_2](img/A11_PBI_2.png)
 ![A11_PBI_3](img/A11_PBI_3.png)
+![A11_PBI](archivos/Act 11.pbix)

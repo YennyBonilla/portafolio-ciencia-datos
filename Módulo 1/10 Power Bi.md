@@ -6,4 +6,5 @@ Se incluye versión del dataset sin los renglones correspondientes a las IES que
 
 ## Visuales que sigan tu storyboard
 ![A10_PBI](img/A10_PBI.png)
-![A10_PBI](img/A10_PBI_2.png)
+![A10_PBI_2](img/A10_PBI_2.png)
+![A10_PBI_doc](archivos/Act 10.pbix)
